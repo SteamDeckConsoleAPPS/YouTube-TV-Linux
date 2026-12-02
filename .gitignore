@@ -1,0 +1,7 @@
+build/
+node_modules/
+*.AppImage
+*.log
+.env
+.env.*
+.DS_Store
