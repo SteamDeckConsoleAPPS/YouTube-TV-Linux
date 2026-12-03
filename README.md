@@ -71,3 +71,14 @@ Chromium sandboxing stays enabled. On systems that restrict unprivileged user na
 ## License and credits
 
 Host and controller source: MIT, SteamDeckConsoleAPPS contributors. YouTube and its service interface, content and trademarks belong to their respective owners. This independent project is not affiliated with Google.
+
+<!-- screenshots:start -->
+
+## Screenshots
+
+<table>
+<tr><td width="50%"><img src="docs/screenshots/youtube-tv-search.png" alt="Original YouTube TV guest search and on-screen keyboard." width="480" /><br />Original YouTube TV guest search and on-screen keyboard.</td><td width="50%"><img src="docs/screenshots/youtube-tv-public-playback.png" alt="Actual frame from the public Me at the zoo playback test; the trial was muted and low-resolution." width="480" /><br />Actual frame from the public Me at the zoo playback test; the trial was muted and low-resolution.</td></tr>
+</table>
+
+<!-- screenshots:end -->
+

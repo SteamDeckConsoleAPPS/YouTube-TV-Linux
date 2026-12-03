@@ -71,3 +71,14 @@ npm test
 ## Άδεια και αναφορές
 
 Ο κώδικας της εφαρμογής και του χειριστηρίου διατίθεται με MIT από τους συντελεστές SteamDeckConsoleAPPS. Η διεπαφή, το περιεχόμενο και τα εμπορικά σήματα του YouTube ανήκουν στους αντίστοιχους δικαιούχους. Το ανεξάρτητο αυτό έργο δεν συνδέεται επίσημα με την Google.
+
+<!-- screenshots:start -->
+
+## Εικόνες εφαρμογής
+
+<table>
+<tr><td width="50%"><img src="docs/screenshots/youtube-tv-search.png" alt="Η αυθεντική αναζήτηση επισκέπτη YouTube TV και το πληκτρολόγιο οθόνης." width="480" /><br />Η αυθεντική αναζήτηση επισκέπτη YouTube TV και το πληκτρολόγιο οθόνης.</td><td width="50%"><img src="docs/screenshots/youtube-tv-public-playback.png" alt="Πραγματικό καρέ από τη δοκιμή Me at the zoo, με κλειστό ήχο και χαμηλή ανάλυση." width="480" /><br />Πραγματικό καρέ από τη δοκιμή Me at the zoo, με κλειστό ήχο και χαμηλή ανάλυση.</td></tr>
+</table>
+
+<!-- screenshots:end -->
+
