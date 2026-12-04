@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=YouTube TV for Linux
+Comment=Original YouTube TV interface for Linux
+Exec=youtube-tv-linux
+Icon=youtube-tv-linux
+Categories=AudioVideo;Video;TV;
+Terminal=false
+StartupWMClass=youtube-tv-linux

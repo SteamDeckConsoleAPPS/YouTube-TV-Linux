@@ -15,9 +15,12 @@
   "scripts": {
     "start": "node scripts/run.cjs",
     "check": "node src/host/main.cjs --check",
-    "test": "node --test test/*.test.cjs"
+    "test": "node --test test/*.test.cjs",
+    "prestart": "install-electron",
+    "test:packaging": "node --test packaging/test/*.test.cjs",
+    "build:appimage": "bash packaging/build-appimage.sh"
   },
   "devDependencies": {
-    "electron": "44.8.0"
+    "electron": "git+https://github.com/castlabs/electron-releases.git#v44.10.1+wvcus"
   }
 }
